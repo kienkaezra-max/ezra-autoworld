@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ezra Auto World</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- SEO + Social Sharing -->
+  <meta name="description" content="Ezra Auto World – Luxury cars, reliable parts, and unbeatable deals. Your one-stop auto destination.">
+  <meta property="og:title" content="Ezra Auto World">
+  <meta property="og:description" content="Luxury, reliability, and performance — all in one place.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:url" content="https://ezraautoworld.com">
+
+  <style>
+    /* Smooth scroll */
+    html { scroll-behavior: smooth; }
+
+    /* Scroll animations */
+    .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s ease-in-out; }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+
+    /* Hero fade-in */
+    .fade-in { animation: fadeIn 1.5s ease-in-out forwards; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hover effects */
+    .hover-zoom:hover { transform: scale(1.05); }
+    .hover-glow:hover { box-shadow: 0 0 20px rgba(255,0,0,0.6); }
+
+    /* Promo pulse */
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+    .pulse { animation: pulse 2s infinite; }
+
+    /* Active nav link */
+    .active-link { color: #dc2626; font-weight: bold; }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-900 font-sans">
+
+  <!-- Header -->
+  <header class="fixed top-0 w-full bg-white shadow-md z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <img src="https://cdn-icons-png.flaticon.com/512/743/743922.png" alt="logo" class="w-8 h-8">
+        <h1 class="text-2xl font-bold text-red-600">Ezra Auto World</h1>
+      </div>
+      <nav class="space-x-6 font-semibold">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#cars" class="nav-link">Cars</a>
+        <a href="#parts" class="nav-link">Parts</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#testimonials" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-screen flex items-center justify-center text-center bg-cover bg-center" 
+    style="background-image: url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1920&q=80'); background-attachment: fixed;">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative z-10 text-white fade-in">
+      <h2 class="text-5xl font-extrabold mb-4">Welcome to Ezra Auto World</h2>
+      <p class="text-lg mb-6">Luxury, reliability, and performance — all in one place.</p>
+      <a href="#cars" class="bg-red-600 px-6 py-3 rounded-xl font-bold hover:bg-red-700 transition hover-glow">Shop Cars</a>
+      <a href="#parts" class="ml-4 bg-white text-red-600 px-6 py-3 rounded-xl font-bold hover:bg-gray-200 transition hover-glow">Browse Parts</a>
+    </div>
+  </section>
+
+  <!-- Cars Section -->
+  <section id="cars" class="container mx-auto py-20">
+    <h3 class="text-3xl font-bold text-center mb-12">Our Cars</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Car Card -->
+      <div class="bg-white p-4 rounded-2xl shadow-md hover-zoom reveal relative">
+        <img src="https://images.unsplash.com/photo-1602867741766-d1b8fa1a9ac4?auto=format&fit=crop&w=800&q=80" class="rounded-lg mb-4">
+        <h4 class="text-xl font-bold">Toyota Camry 2022</h4>
+        <p class="text-red-600 font-semibold">$28,000</p>
+        <p class="text-sm text-gray-600">Includes warranty ✅</p>
+        <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 hover-glow">View More</button>
+        <span class="absolute top-4 right-4 bg-green-500 text-white text-xs px-2 py-1 rounded">In Stock</span>
+      </div>
+      <div class="bg-white p-4 rounded-2xl shadow-md hover-zoom reveal relative">
+        <img src="https://images.unsplash.com/photo-1597004897433-93f0649b0084?auto=format&fit=crop&w=800&q=80" class="rounded-lg mb-4">
+        <h4 class="text-xl font-bold">BMW M4 2023</h4>
+        <p class="text-red-600 font-semibold">$74,000</p>
+        <p class="text-sm text-gray-600">Includes warranty ✅</p>
+        <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 hover-glow">View More</button>
+        <span class="absolute top-4 right-4 bg-green-500 text-white text-xs px-2 py-1 rounded">In Stock</span>
+      </div>
+      <div class="bg-white p-4 rounded-2xl shadow-md hover-zoom reveal relative">
+        <img src="https://images.unsplash.com/photo-1601924462540-44c94c882fd9?auto=format&fit=crop&w=800&q=80" class="rounded-lg mb-4">
+        <h4 class="text-xl font-bold">Tesla Model S</h4>
+        <p class="text-red-600 font-semibold">$89,000</p>
+        <p class="text-sm text-gray-600">Includes warranty ✅</p>
+        <button class="mt-4 bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 hover-glow">View More</button>
+        <span class="absolute top-4 right-4 bg-green-500 text-white text-xs px-2 py-1 rounded">In Stock</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banner -->
+  <section class="bg-red-600 text-white py-8 text-center text-2xl font-bold pulse reveal">
+    🔥 Buy 2+ Items and Get an Exclusive Discount!
+  </section>
+
+  <!-- Parts Section -->
+  <section id="parts" class="container mx-auto py-20">
+    <h3 class="text-3xl font-bold text-center mb-12">Car Parts</h3>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+      <div class="bg-white p-4 rounded-xl shadow-md hover-zoom reveal">
+        <img src="https://images.unsplash.com/photo-1616469829037-d8b21aa0f88d?auto=format&fit=crop&w=800&q=80" class="rounded-lg mb-2">
+        <h4 class="font-bold">Alloy Wheels</h4>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow-md hover-zoom reveal">
+        <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80" class="rounded-lg mb-2">
+        <h4 class="font-bold">Performance Tires</h4>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow-md hover-zoom reveal">
+        <img src="https://images.unsplash.com/photo-1622652233119-2e79fba399a8?auto=format&fit=crop&w=800&q=80" class="rounded-lg mb-2">
+        <h4 class="font-bold">Car Audio System</h4>
+      </div>
+      <div class="bg-white p-4 rounded-xl shadow-md hover-zoom reveal">
+        <img src="https://images.unsplash.com/photo-1620891549027-1a5f85c9b613?auto=format&fit=crop&w=800&q=80" class="rounded-lg mb-2">
+        <h4 class="font-bold">Engine Oil Kit</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container mx-auto py-20 reveal">
+    <h3 class="text-3xl font-bold text-center mb-6">About Us</h3>
+    <p class="max-w-2xl mx-auto text-center text-gray-700">Ezra Auto World is your one-stop destination for luxury and reliable vehicles. From SUVs to sports cars and essential parts, we guarantee quality, trust, and customer satisfaction.</p>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="bg-gray-100 py-20 reveal">
+    <h3 class="text-3xl font-bold text-center mb-12">What Our Customers Say</h3>
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-xl shadow-md text-center hover-zoom">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-16 h-16 mx-auto rounded-full mb-4">
+        <p class="italic">"Ezra Auto World helped me find my dream car at a great price. Amazing service!"</p>
+        <h4 class="mt-4 font-bold">John D.</h4>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md text-center hover-zoom">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-16 h-16 mx-auto rounded-full mb-4">
+        <p class="italic">"The parts are top quality and delivery was super fast. Highly recommend."</p>
+        <h4 class="mt-4 font-bold">Sarah K.</h4>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-md text-center hover-zoom">
+        <img src="https://randomuser.me/api/portraits/men/53.jpg" class="w-16 h-16 mx-auto rounded-full mb-4">
+        <p class="italic">"Great customer service and the warranty gives me peace of mind."</p>
+        <h4 class="mt-4 font-bold">Michael A.</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact" class="bg-gray-900 text-white py-12 reveal">
+    <div class="container mx-auto text-center">
+      <h4 class="text-2xl font-bold mb-4">Contact Us</h4>
+      <p class="mb-2">Phone: +234 905 709 8225</p>
+      <p class="mb-6">Email: info@ezraautoworld.com</p>
+
+      <!-- Contact Form -->
+      <form class="max-w-xl mx-auto bg-gray-800 p-6 rounded-xl space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg text-black" required>
+        <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg text-black" required>
+        <textarea placeholder="Your Message" rows="4" class="w-full p-3 rounded-lg text-black" required></textarea>
+        <button class="bg-red-600 px-6 py-3 rounded-lg font-bold hover:bg-red-700 hover-glow text-white w-full">Send Message</button>
+      </form>
+
+      <div class="space-x-4 mt-6">
+        <a href="#" class="hover:underline">Facebook</a>
+        <a href="#" class="hover:underline">Instagram</a>
+        <a href="#" class="hover:underline">Twitter</a>
+      </div>
+      <p class="mt-6 text-sm text-gray-400">© 2025 Ezra Auto World. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll + Active Nav Script -->
+  <script>
+    // Reveal on scroll
+    const reveals = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add("active");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+    reveals.forEach(reveal => observer.observe(reveal));
+
+    // Active nav highlight
+    const sections = document.querySelectorAll("section, footer");
+    const navLinks = document.querySelectorAll(".nav-link");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(sec => {
+        const secTop = sec.offsetTop - 80;
+        if (scrollY >= secTop) current = sec.getAttribute("id");
+      });
+      navLinks.forEach(link => {
+        link.classList.remove("active-link");
+        if (link.getAttribute("href") === "#" + current) {
+          link.classList.add("active-link");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
