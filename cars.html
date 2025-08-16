@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autoverse Cars</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; 
+             background: rgba(0,0,0,0.7); justify-content: center; align-items: center; }
+    .modal-content { background: white; padding: 20px; border-radius: 12px; max-width: 500px; text-align: center; }
+  </style>
+</head>
+<body class="bg-gray-100">
+
+  <section id="cars" class="py-20 bg-gray-100">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-8">Our Cars</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- Toyota Camry -->
+        <div onclick="openModal('camry')" class="cursor-pointer bg-white p-4 rounded-2xl shadow-md hover:shadow-lg transition">
+          <img src="https://cars.usnews.com/pics/size/640x420/images/Auto/izmo/i227126/2022_toyota_camry_angularfront.jpg" class="rounded-lg mb-4 w-full h-48 object-cover" alt="2022 Toyota Camry">
+          <h4 class="text-xl font-bold">Toyota Camry 2022</h4>
+          <p class="text-red-600 font-semibold">$28,000</p>
+        </div>
+
+        <!-- BMW M4 -->
+        <div onclick="openModal('bmw')" class="cursor-pointer bg-white p-4 rounded-2xl shadow-md hover:shadow-lg transition">
+          <img src="https://hips.hearstapps.com/hmg-prod/images/2023-bmw-m4-coupe-mmp-1-1667506159.jpg" class="rounded-lg mb-4 w-full h-48 object-cover" alt="2023 BMW M4">
+          <h4 class="text-xl font-bold">BMW M4 2023</h4>
+          <p class="text-red-600 font-semibold">$74,000</p>
+        </div>
+
+        <!-- Tesla Model S -->
+        <div onclick="openModal('tesla')" class="cursor-pointer bg-white p-4 rounded-2xl shadow-md hover:shadow-lg transition">
+          <img src="https://tesla-cdn.thron.com/delivery/public/image/tesla/0b1ec70f-7cf8-40b5-bd9d-432a2c541f21/bvlatuR/std/2880x1800/_25-Hero-D" class="rounded-lg mb-4 w-full h-48 object-cover" alt="Tesla Model S">
+          <h4 class="text-xl font-bold">Tesla Model S</h4>
+          <p class="text-red-600 font-semibold">$89,000</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Toyota Modal -->
+  <div id="modal-camry" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal('camry')" class="cursor-pointer text-red-500 float-right text-xl">&times;</span>
+      <h2 class="text-2xl font-bold mb-2">Toyota Camry 2022</h2>
+      <img src="https://cars.usnews.com/pics/size/640x420/images/Auto/izmo/i227126/2022_toyota_camry_angularfront.jpg" class="rounded-lg mb-4 w-full h-56 object-cover">
+      <p class="text-red-600 font-semibold mb-2">$28,000</p>
+      <p>Reliable and stylish sedan with modern safety features.</p>
+    </div>
+  </div>
+
+  <!-- BMW Modal -->
+  <div id="modal-bmw" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal('bmw')" class="cursor-pointer text-red-500 float-right text-xl">&times;</span>
+      <h2 class="text-2xl font-bold mb-2">BMW M4 2023</h2>
+      <img src="https://hips.hearstapps.com/hmg-prod/images/2023-bmw-m4-coupe-mmp-1-1667506159.jpg" class="rounded-lg mb-4 w-full h-56 object-cover">
+      <p class="text-red-600 font-semibold mb-2">$74,000</p>
+      <p>High-performance sports car with luxury design.</p>
+    </div>
+  </div>
+
+  <!-- Tesla Modal -->
+  <div id="modal-tesla" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal('tesla')" class="cursor-pointer text-red-500 float-right text-xl">&times;</span>
+      <h2 class="text-2xl font-bold mb-2">Tesla Model S</h2>
+      <img src="https://tesla-cdn.thron.com/delivery/public/image/tesla/0b1ec70f-7cf8-40b5-bd9d-432a2c541f21/bvlatuR/std/2880x1800/_25-Hero-D" class="rounded-lg mb-4 w-full h-56 object-cover">
+      <p class="text-red-600 font-semibold mb-2">$89,000</p>
+      <p>Premium electric car with autopilot and long range.</p>
+    </div>
+  </div>
+
+  <script>
+    function openModal(car) { document.getElementById("modal-" + car).style.display = "flex"; }
+    function closeModal(car) { document.getElementById("modal-" + car).style.display = "none"; }
+  </script>
+
+</body>
+</html>
